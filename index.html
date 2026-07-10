@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pablo Asantes — Personal Training & Bodybuilding Coaching | El Paso</title>
+<meta name="description" content="Personal training, bodybuilding, and contest prep coaching in El Paso with Pablo Asantes. 1-on-1 training, online coaching, and custom nutrition plans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0f; --panel:#16161a; --panel-2:#1d1d22; --volt:#c2ff33; --volt-d:#9ed61f;
+    --white:#f4f5f2; --muted:#9fa29d; --line:rgba(255,255,255,.10);
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%; overflow-x:hidden; scroll-behavior:smooth;}
+  body{margin:0; background:var(--bg); color:var(--white); font-family:"Source Sans 3",-apple-system,system-ui,sans-serif; font-size:17px; line-height:1.6; width:100%; max-width:100%; overflow-x:hidden; overflow-wrap:break-word;}
+  h1,h2,h3,p,li,.eyebrow{overflow-wrap:break-word;}
+  .display{font-family:"Anton",Impact,sans-serif; font-weight:400; letter-spacing:.5px; text-transform:uppercase;}
+  a{color:var(--volt);}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 24px;}
+  .eyebrow{font-size:12px; letter-spacing:4px; text-transform:uppercase; color:var(--volt); font-weight:700; margin:0 0 12px;}
+  .btn{display:inline-block; font-weight:700; padding:15px 32px; border-radius:2px; text-decoration:none; font-size:15px; letter-spacing:1px; text-transform:uppercase; transition:transform .15s, background .2s;}
+  .btn.primary{background:var(--volt); color:#12140a;}
+  .btn.primary:hover{background:var(--volt-d);}
+  .btn.ghost{background:transparent; color:var(--white); border:2px solid rgba(255,255,255,.25);}
+  .btn.ghost:hover{border-color:var(--volt); color:var(--volt);}
+
+  header.hero{position:relative; min-height:min(92vh,780px); display:flex; align-items:center;
+    background:radial-gradient(100% 80% at 80% 0%, rgba(194,255,51,.14) 0%, rgba(13,13,15,0) 55%), linear-gradient(180deg,#101012,#0d0d0f); border-bottom:3px solid var(--volt); overflow:hidden;}
+  header.hero::after{content:""; position:absolute; right:-10%; top:0; bottom:0; width:60%;
+    background:repeating-linear-gradient(115deg, rgba(194,255,51,.05) 0 3px, transparent 3px 26px); pointer-events:none;}
+  .hero-inner{position:relative; z-index:2; padding:96px 0 84px;}
+  .brandrow{display:flex; align-items:center; gap:13px; margin-bottom:30px;}
+  .mark{width:48px; height:48px; background:var(--volt); color:#12140a; display:grid; place-items:center; font-family:"Anton",sans-serif; font-size:26px; border-radius:3px;}
+  .brandrow span{letter-spacing:2.5px; text-transform:uppercase; font-size:12.5px; color:var(--muted);}
+  h1.title{font-family:"Anton",Impact,sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(46px,12vw,108px); line-height:.9; margin:0; letter-spacing:1px;}
+  h1.title .hl{color:var(--volt);}
+  .hero .lede{font-size:clamp(18px,2.6vw,22px); max-width:540px; color:var(--muted); margin:26px 0 36px;}
+  .cta-row{display:flex; flex-wrap:wrap; gap:14px;}
+
+  section{padding:82px 0; border-bottom:1px solid var(--line);}
+  h2.head{font-family:"Anton",Impact,sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(30px,6vw,56px); line-height:.98; margin:4px 0 18px; letter-spacing:.5px;}
+  .two{display:grid; grid-template-columns:1fr; gap:40px; align-items:center;}
+  @media(min-width:820px){.two{grid-template-columns:1fr 1fr; gap:56px;}}
+  .about p{color:var(--muted); font-size:18px;}
+  .photo{background:linear-gradient(150deg,#26261c,#111);border:1px solid var(--line); border-radius:10px; aspect-ratio:4/5; display:grid; place-items:center; color:rgba(194,255,51,.5); font-size:13px; letter-spacing:2px; text-transform:uppercase; text-align:center; padding:20px;}
+  .stats{display:flex; gap:28px; flex-wrap:wrap; margin-top:24px;}
+  .stat b{font-family:"Anton",sans-serif; font-size:38px; color:var(--volt); display:block; line-height:1;}
+  .stat span{color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:1px;}
+
+  .programs{background:var(--panel);}
+  .p-grid{display:grid; grid-template-columns:1fr; gap:16px; margin-top:20px;}
+  @media(min-width:640px){.p-grid{grid-template-columns:1fr 1fr;}}
+  @media(min-width:980px){.p-grid{grid-template-columns:1fr 1fr 1fr;}}
+  .prog{background:var(--panel-2); border:1px solid var(--line); border-radius:10px; padding:28px; transition:transform .18s, border-color .2s;}
+  .prog:hover{transform:translateY(-4px); border-color:var(--volt);}
+  .prog h3{font-family:"Anton",sans-serif; font-weight:400; text-transform:uppercase; font-size:20px; margin:0 0 8px; letter-spacing:.5px;}
+  .prog p{margin:0; color:var(--muted); font-size:15.5px;}
+
+  .results{background:#0b0b0d;}
+  .r-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:16px;}
+  @media(min-width:760px){.r-grid{grid-template-columns:repeat(4,1fr);}}
+  .tile{aspect-ratio:3/4; border:1px solid var(--line); background:linear-gradient(160deg,#20241a,#111); display:grid; place-items:center; color:rgba(194,255,51,.5); font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:center; padding:8px;}
+
+  .steps ol{list-style:none; counter-reset:s; padding:0; margin:22px 0 0; display:grid; grid-template-columns:1fr; gap:16px;}
+  @media(min-width:720px){.steps ol{grid-template-columns:1fr 1fr;}}
+  .steps li{counter-increment:s; position:relative; padding:22px 22px 22px 70px; background:var(--panel); border:1px solid var(--line); border-radius:10px;}
+  .steps li::before{content:counter(s); position:absolute; left:20px; top:16px; font-family:"Anton",sans-serif; font-size:34px; color:var(--volt);}
+  .steps li b{display:block; font-family:"Anton",sans-serif; text-transform:uppercase; font-size:18px; margin-bottom:3px; letter-spacing:.5px;}
+  .steps li span{color:var(--muted); font-size:15.5px;}
+
+  .contact{background:var(--volt); color:#111;}
+  .contact .eyebrow{color:#2c3a00;}
+  .contact h2, .contact p{color:#111;}
+  .contact-grid{display:grid; grid-template-columns:1fr; gap:34px; margin-top:20px;}
+  @media(min-width:820px){.contact-grid{grid-template-columns:1fr 1fr; gap:56px;}}
+  .book-info .big{font-family:"Anton",sans-serif; font-size:clamp(28px,5vw,40px); color:#111; text-decoration:none; display:inline-block; margin:6px 0 10px;}
+  form{display:grid; gap:14px;}
+  label{display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:#2c3a00; font-weight:700; margin-bottom:6px;}
+  input,select,textarea{width:100%; background:#12140a; border:1px solid #2c3a00; color:var(--volt); padding:12px 14px; border-radius:5px; font-family:inherit; font-size:16px;}
+  input::placeholder,textarea::placeholder{color:#6f7a3a;}
+  input:focus,select:focus,textarea:focus{outline:none; border-color:#111; box-shadow:0 0 0 2px rgba(0,0,0,.25);}
+  textarea{min-height:110px; resize:vertical;}
+  .contact .btn.primary{background:#111; color:var(--volt);}
+  .form-note{font-size:13px; color:#3c4a10; font-style:italic;}
+
+  footer{background:#0a0a0c; text-align:center; padding:40px 24px; color:var(--muted); font-size:14px;}
+  footer .fb{font-family:"Anton",sans-serif; color:var(--volt); font-size:22px; display:block; margin-bottom:6px; letter-spacing:1px;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;} *{transition:none!important;}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="brandrow"><div class="mark">P</div><span>Pablo Asantes &middot; Personal Training &middot; El Paso</span></div>
+    <h1 class="title">Build the body<br><span class="hl">you've earned.</span></h1>
+    <p class="lede">Personal training and bodybuilding coaching in El Paso. Real programming, real nutrition, and a coach who holds you to it, so you actually get the results you keep showing up for.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#contact">Start your transformation</a>
+      <a class="btn ghost" href="#programs">See programs</a>
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Your coach</p>
+      <h2 class="head">Meet Pablo</h2>
+      <p>Pablo Asantes is an El Paso personal trainer and bodybuilding coach who's spent years in the trenches, both under the bar and in the corner of clients chasing real change. His approach is simple: smart programming, honest nutrition, and accountability that doesn't let you quit on yourself.</p>
+      <p>Beginner or competitor, he'll meet you where you are and build the plan that gets you where you want to be.</p>
+      <div class="stats">
+        <div class="stat"><b>10+</b><span>Years coaching</span></div>
+        <div class="stat"><b>100s</b><span>Clients trained</span></div>
+        <div class="stat"><b>1:1</b><span>Real accountability</span></div>
+      </div>
+    </div>
+    <div class="photo">Photo of Pablo here</div>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <p class="eyebrow">What you get</p>
+    <h2 class="head">Programs built for results</h2>
+    <div class="p-grid">
+      <div class="prog"><h3>1-on-1 Training</h3><p>In-person sessions with programming, coaching, and form dialed to you and your goals.</p></div>
+      <div class="prog"><h3>Online Coaching</h3><p>Train anywhere with custom workouts, check-ins, and adjustments straight from your phone.</p></div>
+      <div class="prog"><h3>Custom Nutrition</h3><p>A real meal plan built around your body and your life, no crash diets, no guesswork.</p></div>
+      <div class="prog"><h3>Bodybuilding & Contest Prep</h3><p>Peak for the stage with expert prep, posing, and periodization from someone who's done it.</p></div>
+      <div class="prog"><h3>Strength & Muscle</h3><p>Get bigger and stronger with progressive programming that actually adds plates and size.</p></div>
+      <div class="prog"><h3>Fat Loss & Recomp</h3><p>Drop fat and build muscle at the same time with a plan you can actually stick to.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="results">
+  <div class="wrap">
+    <p class="eyebrow">Proof</p>
+    <h2 class="head">Results that speak</h2>
+    <div class="r-grid">
+      <div class="tile">Before / after here</div>
+      <div class="tile">Client result here</div>
+      <div class="tile">Client result here</div>
+      <div class="tile">Client result here</div>
+    </div>
+    <p style="margin-top:16px; color:var(--muted); font-style:italic; font-size:15px;">Drop in real client transformations, they sell better than anything.</p>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 class="head">Your plan of attack</h2>
+    <ol>
+      <li><b>Free consult</b><span>Tell Pablo your goals, your schedule, and where you're starting from.</span></li>
+      <li><b>Custom plan</b><span>He builds your training and nutrition around your body and your life.</span></li>
+      <li><b>Put in work</b><span>Train with real coaching and check-ins that keep you accountable.</span></li>
+      <li><b>See results</b><span>Track progress, adjust, and keep leveling up, for good.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Let's go</p>
+    <h2 class="head">Start today</h2>
+    <div class="contact-grid">
+      <div class="book-info">
+        <p>Ready to change how you look and feel? Reach out for a free consult and let's build your plan.</p>
+        <a class="big" href="tel:+19155550100">(915) 555-0100</a>
+        <p>Training in El Paso &amp; online, worldwide</p>
+        <p>pablo@pabloasantes.com</p>
+      </div>
+      <form action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST">
+        <div><label for="name">Name</label><input id="name" name="name" required></div>
+        <div><label for="contact">Email or phone</label><input id="contact" name="contact" required></div>
+        <div><label for="goal">Your main goal</label>
+          <select id="goal" name="goal">
+            <option>Build muscle</option><option>Lose fat</option><option>Contest prep / bodybuilding</option>
+            <option>Get stronger</option><option>Online coaching</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div><label for="msg">Tell Pablo about you</label><textarea id="msg" name="message" placeholder="New to the gym, want to add size, can train 4 days a week..."></textarea></div>
+        <button class="btn primary" type="submit" style="justify-self:start;">Request free consult</button>
+        <p class="form-note">Placeholder form, connect to a real inbox before launch.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="fb">Pablo Asantes</span>
+    Personal Training &amp; Bodybuilding Coaching &middot; El Paso, TX &amp; Online &middot; (915) 555-0100
+  </div>
+</footer>
+
+</body>
+</html>
